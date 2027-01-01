@@ -10,6 +10,10 @@ A document intelligence portfolio extension of [DocsGPT by Arc53 and contributor
 - **Evidence review starter:** when exactly one ready document is selected, the home screen offers a focused prompt asking for key claims with citations and unsupported claims to be flagged. This uses the existing chat pipeline; it does not independently verify facts or guarantee grounding.
 - Updated localized starter text and a unit-test expectation covering the new suggestion.
 
+## Limited serverless portfolio edition (draft)
+
+An isolated FastAPI demo under [deployment/serverless](deployment/serverless/README.md) is being prepared for free hosting. It uses real PDF/TXT extraction, bounded passage chunking, lexical BM25 retrieval and Gemini answers with validated passage quotes. Documents are tab-local only; no cloud document library or upstream vector/agent functionality is claimed. Real deployed end-to-end acceptance is pending. Upstream DocsGPT remains unchanged.
+
 ## Run from the source checkout
 
 Follow the existing [development guide](https://docs.docsgpt.cloud/Deploying/Development-Environment). Use Python 3.12, Node.js 22, PostgreSQL and Redis. Configure your own environment and model provider; never commit API keys. The upstream setup supports the source checkout; hosted upstream images may not contain this fork's UI changes.
